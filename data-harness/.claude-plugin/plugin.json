@@ -1,0 +1,10 @@
+{
+  "name": "data-harness",
+  "version": "0.1.0",
+  "description": "데이터 처리 자동화용 하네스: 프로젝트 뼈대(지시서), 데이터 프로파일링, 파이프라인 생성, 독립 검증, 원본 데이터 보호 훅",
+  "author": {
+    "name": "최희진"
+  },
+  "license": "MIT",
+  "keywords": ["harness", "data-processing", "automation", "pandas", "ax"]
+}
